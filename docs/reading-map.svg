@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 242" width="560" height="242" role="img" aria-labelledby="title desc">
+  <title id="title">经典论文的两条阅读路径</title>
+  <desc id="desc">卷一按能力和模态选组，卷二按大模型生命周期选组。两卷都可以从一个主线问题进入单篇，再做理解检查。</desc>
+  <g font-family="system-ui, sans-serif" fill="#2c3e50">
+    <path fill="#eff6f2" d="M4 4h268v108H4z"/>
+    <path fill="#f0f4f8" d="M288 4h268v108H288z"/>
+    <g font-size="16" fill="#506473">
+      <text x="20" y="33">卷一 · 36 篇</text>
+      <text x="304" y="33">卷二 · 20 篇</text>
+    </g>
+    <g font-size="22" font-weight="600">
+      <text x="20" y="66">AI 能做什么？</text>
+      <text x="304" y="66">大模型是怎样建成的？</text>
+    </g>
+    <g font-size="16">
+      <text x="20" y="95">按能力与模态选组</text>
+      <text x="304" y="95">按生命周期选组</text>
+    </g>
+    <g fill="none" stroke="#738b80" stroke-width="2">
+      <path d="M138 112v18h284v-18m-142 18v17m-5-5 5 5 5-5"/>
+    </g>
+    <text x="280" y="176" font-size="20" text-anchor="middle">分组：选一个想弄懂的问题</text>
+    <path d="M280 185v16m-5-5 5 5 5-5" fill="none" stroke="#738b80" stroke-width="2"/>
+    <text x="280" y="231" font-size="20" text-anchor="middle">单篇：读代表论文，用理解检查自测</text>
+  </g>
+</svg>
