@@ -1,6 +1,6 @@
 # 36 篇论文目录
 
-主数据源见 [catalog/papers.yml](catalog/papers.yml)。本页用于站点浏览，编号保持与主数据源一致。
+主数据源见 [catalog/papers.yml](https://ai-papers.zyxooo.com/catalog/papers.yml)。本页用于站点浏览，编号保持与主数据源一致。
 
 ## 计算机视觉
 

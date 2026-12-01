@@ -174,4 +174,4 @@ RLHF 分三步，像一条流水线。
 - RLHF 用于摘要：Stiennon 等，Learning to Summarize from Human Feedback，https://arxiv.org/abs/2009.01325
 - 用 AI 反馈替代部分人类反馈：Bai 等，Constitutional AI: Harmlessness from AI Feedback，https://arxiv.org/abs/2212.08073
 - 简化 RLHF 流程的后续：Rafailov 等，Direct Preference Optimization，https://arxiv.org/abs/2305.18290
-- 跨卷·延伸（卷一）：[GPT-3](../../nlp/17-gpt-3.md) —— 指令对齐所基于的基座模型。
+- 跨卷·延伸（卷一）：[GPT-3](/notes/nlp/17-gpt-3.md) —— 指令对齐所基于的基座模型。

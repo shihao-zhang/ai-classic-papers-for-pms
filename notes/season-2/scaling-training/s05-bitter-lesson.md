@@ -155,7 +155,7 @@ Sutton 没有说人类知识完全没用，他区分了两类「塞知识」的�
 ## 延伸阅读
 
 - 原论文（官方网页，非 arXiv）：Rich Sutton，The Bitter Lesson，http://www.incompleteideas.net/IncIdeas/BitterLesson.html
-- 实证版的规模化：Kaplan 等，Scaling Laws for Neural Language Models，https://arxiv.org/abs/2001.08361 · [本卷笔记](./s06-scaling-laws.md)
-- 修正规模配比：Hoffmann 等，Training Compute-Optimal Large Language Models（Chinchilla），https://arxiv.org/abs/2203.15556 · [本卷笔记](./s07-chinchilla.md)
+- 实证版的规模化：Kaplan 等，Scaling Laws for Neural Language Models，https://arxiv.org/abs/2001.08361 · [本卷笔记](/notes/season-2/scaling-training/s06-scaling-laws.md)
+- 修正规模配比：Hoffmann 等，Training Compute-Optimal Large Language Models（Chinchilla），https://arxiv.org/abs/2203.15556 · [本卷笔记](/notes/season-2/scaling-training/s07-chinchilla.md)
 - 把规模红利落到产品：Brown 等，Language Models are Few-Shot Learners（GPT-3），https://arxiv.org/abs/2005.14165
 - 一篇有代表性的反思/争论：Sara Hooker，The Hardware Lottery，https://arxiv.org/abs/2009.06489

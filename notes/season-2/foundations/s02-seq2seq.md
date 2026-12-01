@@ -157,4 +157,4 @@ decoder 是另一个 LSTM，它以 encoder 输出的那个向量作为初始状�
 - 同期 encoder-decoder（GRU）：Cho 等，Learning Phrase Representations using RNN Encoder-Decoder for Statistical Machine Translation，https://arxiv.org/abs/1406.1078
 - 后续代表工作（解决定长瓶颈）：Bahdanau、Cho、Bengio，Neural Machine Translation by Jointly Learning to Align and Translate，https://arxiv.org/abs/1409.0473
 - 后续代表工作（生产级 NMT）：Wu 等，Google's Neural Machine Translation System，https://arxiv.org/abs/1609.08144
-- 跨卷·延伸（卷一）：[Transformer](../../nlp/11-transformer.md) —— encoder-decoder 思路的接棒者。
+- 跨卷·延伸（卷一）：[Transformer](/notes/nlp/11-transformer.md) —— encoder-decoder 思路的接棒者。

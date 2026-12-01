@@ -178,4 +178,4 @@ DPO 的核心思路：既然我们有「同一个 prompt 下，人类/模型更�
 - 偏好优化方法基础：Rafailov 等，Direct Preference Optimization，https://arxiv.org/abs/2305.18290
 - 前序版本：Ivison 等，Camels in a Changing Climate: Enhancing LM Adaptation with Tulu 2，https://arxiv.org/abs/2311.10702
 - 同期可验证奖励 RL 推理路线：DeepSeek-AI，DeepSeek-R1，https://arxiv.org/abs/2501.12948
-- 本卷·延伸：[InstructGPT](./s15-instructgpt.md) —— 后训练范式的起点（SFT + 奖励模型 + PPO）。
+- 本卷·延伸：[InstructGPT](/notes/season-2/post-training-alignment/s15-instructgpt.md) —— 后训练范式的起点（SFT + 奖励模型 + PPO）。

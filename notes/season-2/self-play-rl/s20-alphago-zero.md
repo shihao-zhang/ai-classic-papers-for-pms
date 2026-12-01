@@ -185,4 +185,4 @@ AlphaGo Zero 相比 2016 版，是一次「做减法」的重新设计——拿�
 - 原论文：Silver 等，Mastering the Game of Go without Human Knowledge，https://www.nature.com/articles/nature24270
 - 跨棋类泛化的后续：Silver 等，A General Reinforcement Learning Algorithm that Masters Chess, Shogi, and Go through Self-Play（AlphaZero），https://arxiv.org/abs/1712.01815
 - 进一步去掉规则依赖：Schrittwieser 等，Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model（MuZero），https://arxiv.org/abs/1911.08265
-- 跨卷·延伸（卷一）：[AlphaGo](../../reinforcement-learning/35-alphago.md) —— 含人类先验的前身。
+- 跨卷·延伸（卷一）：[AlphaGo](/notes/reinforcement-learning/35-alphago.md) —— 含人类先验的前身。

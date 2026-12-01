@@ -2,7 +2,7 @@
 
 卷二与[卷一·能力演进地图](papers.md)是同一片经典论文的**两种视角，不是先后续集**：卷一按能力/模态横切（CV / NLP / 多模态 / 生成 / 自监督 / RL），卷二按大模型生命周期纵切（前史 → 数据 → Infra → 缩放 → 训练 → 对齐 → 推理/Agent）。因为卷二是视角而非时间线，它会包含早于卷一 Transformer 的「前史」（Word2Vec / Seq2Seq / Attention）。
 
-卷二不参与主 36 篇编号，单独用 `sNN` 编号；数据源见 [catalog/papers-season-2.yml](catalog/papers-season-2.yml)。
+卷二不参与主 36 篇编号，单独用 `sNN` 编号；数据源见 [catalog/papers-season-2.yml](https://ai-papers.zyxooo.com/catalog/papers-season-2.yml)。
 
 > 当前状态：20 篇正文已全部补齐，并经 codex 独立 review + 维护者逐条核实修复，状态已提升至 `reviewed`。每篇笔记沿用与卷一相同的七问结构与「理解检查 + 参考要点」规范；review 记录见 `reviews/codex/`。
 

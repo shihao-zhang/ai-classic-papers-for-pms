@@ -52,7 +52,7 @@
 - 视觉 Transformer 与自监督：[ViT](notes/vision-transformer-self-supervised/30-vit.md)、[MAE](notes/vision-transformer-self-supervised/31-mae.md)、[SimCLR](notes/vision-transformer-self-supervised/32-simclr.md)、[MoCo](notes/vision-transformer-self-supervised/33-moco.md)
 - 强化学习：[DQN](notes/reinforcement-learning/34-dqn.md)、[AlphaGo](notes/reinforcement-learning/35-alphago.md)、[PPO](notes/reinforcement-learning/36-ppo.md)
 
-完整数据源见 [catalog/papers.yml](catalog/papers.yml)。
+完整数据源见 [catalog/papers.yml](https://ai-papers.zyxooo.com/catalog/papers.yml)。
 
 ## 卷二·大模型范式演进（20 篇）
 
@@ -66,7 +66,7 @@
 - 推理与 Agent：[Chain-of-Thought](notes/season-2/reasoning-agents/s18-chain-of-thought.md)、[ReAct](notes/season-2/reasoning-agents/s19-react.md)
 - 自博弈与强化学习：[AlphaGo Zero](notes/season-2/self-play-rl/s20-alphago-zero.md)
 
-完整数据源见 [catalog/papers-season-2.yml](catalog/papers-season-2.yml)。
+完整数据源见 [catalog/papers-season-2.yml](https://ai-papers.zyxooo.com/catalog/papers-season-2.yml)。
 
 ## 笔记怎么读
 

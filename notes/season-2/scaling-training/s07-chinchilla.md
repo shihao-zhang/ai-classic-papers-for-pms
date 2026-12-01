@@ -161,6 +161,6 @@ Chinchilla 是大模型「算力经济学」的转折点，它的核心洞见至
 ## 延伸阅读
 
 - 原论文：Hoffmann 等，Training Compute-Optimal Large Language Models（Chinchilla），https://arxiv.org/abs/2203.15556
-- 被它修正的工作：Kaplan 等，Scaling Laws for Neural Language Models，https://arxiv.org/abs/2001.08361 · [本卷笔记](./s06-scaling-laws.md)
+- 被它修正的工作：Kaplan 等，Scaling Laws for Neural Language Models，https://arxiv.org/abs/2001.08361 · [本卷笔记](/notes/season-2/scaling-training/s06-scaling-laws.md)
 - 「过度训练换推理便宜」的代表：Touvron 等，LLaMA: Open and Efficient Foundation Language Models，https://arxiv.org/abs/2302.13971
-- 思想源头：Rich Sutton，The Bitter Lesson，http://www.incompleteideas.net/IncIdeas/BitterLesson.html · [本卷笔记](./s05-bitter-lesson.md)
+- 思想源头：Rich Sutton，The Bitter Lesson，http://www.incompleteideas.net/IncIdeas/BitterLesson.html · [本卷笔记](/notes/season-2/scaling-training/s05-bitter-lesson.md)

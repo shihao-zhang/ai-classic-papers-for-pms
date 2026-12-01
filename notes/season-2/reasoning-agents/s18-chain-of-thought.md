@@ -176,4 +176,4 @@ CoT 最重要、也最常被引用的发现是：**它是一种涌现能力（em
 - 多链投票增强：Wang 等，Self-Consistency Improves Chain of Thought Reasoning，https://arxiv.org/abs/2203.11171
 - 搜索式推理后续：Yao 等，Tree of Thoughts，https://arxiv.org/abs/2305.10601
 - 把推理训练进模型的后续路线：DeepSeek-AI，DeepSeek-R1，https://arxiv.org/abs/2501.12948
-- 本卷·延伸：[ReAct](./s19-react.md) —— 把推理与外部行动（工具/观察）交替起来的 agent 范式。
+- 本卷·延伸：[ReAct](/notes/season-2/reasoning-agents/s19-react.md) —— 把推理与外部行动（工具/观察）交替起来的 agent 范式。

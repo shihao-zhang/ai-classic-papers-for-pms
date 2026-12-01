@@ -160,4 +160,4 @@ Bahdanau attention 作为一个 RNN 上的模块，今天已经不再被直接�
 - 前序瓶颈来源：Sutskever、Vinyals、Le，Sequence to Sequence Learning with Neural Networks，https://arxiv.org/abs/1409.3215
 - 后续代表工作（点积打分变体）：Luong、Pham、Manning，Effective Approaches to Attention-based Neural Machine Translation，https://arxiv.org/abs/1508.04025
 - 后续代表工作（把 attention 推到极致）：Vaswani 等，Attention Is All You Need，https://arxiv.org/abs/1706.03762
-- 跨卷·延伸（卷一）：[Transformer](../../nlp/11-transformer.md) —— 把 attention 推到极致的后继。
+- 跨卷·延伸（卷一）：[Transformer](/notes/nlp/11-transformer.md) —— 把 attention 推到极致的后继。

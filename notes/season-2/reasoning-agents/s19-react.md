@@ -178,4 +178,4 @@ ReAct 的精髓在于「想」和「做」的**协同**，而不只是简单叠�
 - 把工具使用训练进模型：Schick 等，Toolformer: Language Models Can Teach Themselves to Use Tools，https://arxiv.org/abs/2302.04761
 - 加入自我反思的后续：Shinn 等，Reflexion: Language Agents with Verbal Reinforcement Learning，https://arxiv.org/abs/2303.11366
 - 行动式 agent 的前序代表：Nakano 等，WebGPT: Browser-assisted Question-answering with Human Feedback，https://arxiv.org/abs/2112.09332
-- 本卷·延伸：[Chain-of-Thought](./s18-chain-of-thought.md) —— ReAct 中「推理」部分的来源。
+- 本卷·延伸：[Chain-of-Thought](/notes/season-2/reasoning-agents/s18-chain-of-thought.md) —— ReAct 中「推理」部分的来源。

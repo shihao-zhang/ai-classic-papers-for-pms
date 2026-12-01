@@ -166,7 +166,7 @@ Scaling Laws 的问题意识正是：**神经语言模型的性能，能不能�
 ## 延伸阅读
 
 - 原论文：Kaplan 等，Scaling Laws for Neural Language Models，https://arxiv.org/abs/2001.08361
-- 思想前身：Rich Sutton，The Bitter Lesson，http://www.incompleteideas.net/IncIdeas/BitterLesson.html · [本卷笔记](./s05-bitter-lesson.md)
-- 关键修正：Hoffmann 等，Training Compute-Optimal Large Language Models（Chinchilla），https://arxiv.org/abs/2203.15556 · [本卷笔记](./s07-chinchilla.md)
+- 思想前身：Rich Sutton，The Bitter Lesson，http://www.incompleteideas.net/IncIdeas/BitterLesson.html · [本卷笔记](/notes/season-2/scaling-training/s05-bitter-lesson.md)
+- 关键修正：Hoffmann 等，Training Compute-Optimal Large Language Models（Chinchilla），https://arxiv.org/abs/2203.15556 · [本卷笔记](/notes/season-2/scaling-training/s07-chinchilla.md)
 - 规模化的产品级验证：Brown 等，Language Models are Few-Shot Learners（GPT-3），https://arxiv.org/abs/2005.14165
 - 多模态的 scaling 研究：Henighan 等，Scaling Laws for Autoregressive Generative Modeling，https://arxiv.org/abs/2010.14701

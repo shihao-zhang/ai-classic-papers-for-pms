@@ -169,4 +169,4 @@ Word2Vec 让人印象最深的，是它学出的向量空间里出现了**线性
 - 后续代表工作（全局共现）：Pennington 等，GloVe: Global Vectors for Word Representation，https://nlp.stanford.edu/projects/glove/
 - 后续代表工作（子词解决 OOV）：Bojanowski 等，Enriching Word Vectors with Subword Information (FastText)，https://arxiv.org/abs/1607.04606
 - 后续代表工作（上下文相关词向量）：Peters 等，Deep Contextualized Word Representations (ELMo)，https://arxiv.org/abs/1802.05365
-- 跨卷·延伸（卷一）：[Transformer](../../nlp/11-transformer.md) —— 词向量等前史最终的汇流处。
+- 跨卷·延伸（卷一）：[Transformer](/notes/nlp/11-transformer.md) —— 词向量等前史最终的汇流处。

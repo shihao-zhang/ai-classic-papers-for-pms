@@ -131,6 +131,6 @@ brief 需要包含：
 2. 回答检查题：让 AI 严格点评，不要只让它鼓励。
 3. 分组复盘：用“分组综述学习教练”。
 4. 准备分享：用“口头复述训练”。
-5. 做 slides：先用“NotebookLM deck brief 生成”，再配合 [NotebookLM Slides 提示词](notebooklm-slides-prompt.md)。
+5. 做 slides：先用“NotebookLM deck brief 生成”，再配合 [NotebookLM Slides 提示词](/docs/notebooklm-slides-prompt.md)。
 
 学完的标准不是“AI 解释得很清楚”，而是你能不用原文，独立说清这篇论文的历史问题、关键机制、能力边界和产品启发。

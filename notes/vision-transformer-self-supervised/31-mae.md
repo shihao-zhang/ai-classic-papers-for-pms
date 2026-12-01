@@ -7,7 +7,7 @@
 
 ## 一句话
 
-MAE 把“遮住大部分图像 patch、再让模型重建缺失内容”做成了一条简单又高效的视觉自监督预训练路线：它建立在 [ViT](30-vit.md) 的 patch 化之上，靠**高比例遮挡 + 不对称 encoder-decoder + 像素重建**，让 ViT 能像语言模型用 BERT 那样，从海量无标注图像里学到可迁移的视觉表示，而不必依赖大规模人工标注。
+MAE 把“遮住大部分图像 patch、再让模型重建缺失内容”做成了一条简单又高效的视觉自监督预训练路线：它建立在 [ViT](/notes/vision-transformer-self-supervised/30-vit.md) 的 patch 化之上，靠**高比例遮挡 + 不对称 encoder-decoder + 像素重建**，让 ViT 能像语言模型用 BERT 那样，从海量无标注图像里学到可迁移的视觉表示，而不必依赖大规模人工标注。
 
 ## 背景问题
 
@@ -65,7 +65,7 @@ MAE 的训练目标朴素到有点反直觉：直接预测被遮 patch 的**原�
 
 第四，它把“一个好设计可以同时优化多个维度”示范得很干净。高 mask ratio 同时提难度、降成本，这种“一箭双雕”的结构选择，成了后续很多高效自监督工作的参照。
 
-需要划清的归因边界：MAE 属于 masked image modeling 这一支，和**对比学习路线（DINO、MoCo 等）**、**图文弱监督路线（[CLIP](../multimodal/18-clip.md)）**、**离散 token 重建路线（BEiT）** 是不同方法，各有各的贡献，不能混为一谈、更不能都算到 MAE 头上。
+需要划清的归因边界：MAE 属于 masked image modeling 这一支，和**对比学习路线（DINO、MoCo 等）**、**图文弱监督路线（[CLIP](/notes/multimodal/18-clip.md)）**、**离散 token 重建路线（BEiT）** 是不同方法，各有各的贡献，不能混为一谈、更不能都算到 MAE 头上。
 
 ## 产品经理启发
 
